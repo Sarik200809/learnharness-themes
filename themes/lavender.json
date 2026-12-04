@@ -1,0 +1,18 @@
+{
+	"name": "Lavender",
+	"mode": "dark",
+	"colors": {
+		"background": "#171217",
+		"surface": "#251d25",
+		"border": "#4b3d4a",
+		"text": "#efe3eb",
+		"textMuted": "#af9fac",
+		"accent": "#eab5ed",
+		"bold": "#eab5ed",
+		"italic": "#f6b8ae",
+		"code": "#e6cfa1",
+		"error": "#f0807a",
+		"success": "#9dd6a2",
+		"warning": "#efa868"
+	}
+}
